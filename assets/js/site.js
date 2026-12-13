@@ -109,7 +109,7 @@
       const panel = document.createElement('div');
       panel.className = 'theme-panel'; panel.dataset.c = k;
       panel.innerHTML = `<span class="eyebrow" style="color:var(--c)">Fresh from the lab: ${TOPICS[k].name}</span>
-        <ol>${list.slice(0, 3).map((p) => `<li><a href="${esc(p.url || 'research.html?topic=' + k)}" target="_blank" rel="noopener">${esc(p.title)}</a><small><em>${esc(p.journal)}</em>, ${p.year}</small></li>`).join('')}</ol>
+        <ol>${list.filter((p) => !p.researchOnly).slice(0, 3).map((p) => `<li><a href="${esc(p.url || 'research.html?topic=' + k)}" target="_blank" rel="noopener">${esc(p.title)}</a><small><em>${esc(p.journal)}</em>, ${p.year}</small></li>`).join('')}</ol>
         <a class="btn line small" href="research.html?topic=${k}">See all ${list.length} papers</a>`;
       // place the panel after the last card in the clicked card's row
       const cards = $$('.theme', grid), top = b.offsetTop;
