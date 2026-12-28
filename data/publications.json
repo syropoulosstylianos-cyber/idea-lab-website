@@ -61,18 +61,6 @@
  {
   "n": 105,
   "year": 2026,
-  "authors": "*McLamore, Q., *Syropoulos. S., ‡Law, K.F., Leidner, B., van Bezouw, M., Paladino, M. P., Rovenpor, D., Baumert, A., Bilewicz, M., Bilgen, A., Chatard, A., Chekroun, P., Chinchilla, J., Choi, H.-S., Euh. H., Gomez, A., Kardos, P., Khoo, Y.H., Li, M., Legal, J.-B., Loughnan, S., Mari, S., Tan-Mansukhani, R., Muldoon, O., Noor, M., Petrovic, N., Selvanathan, H.P., Ulug, O.M., Wohl, M., Yeung, W.L.V., Young, K. & Zein, R. A.",
-  "title": "Distrustful Complacency and Compliance with Coronavirus Prevention Measures in the United States and Across the World",
-  "journal": "Group Processes & Intergroup Relations",
-  "url": "https://osf.io/preprints/psyarxiv/d3jtn_v1?view_only=",
-  "cite": "*McLamore, Q., <strong>*Syropoulos. S.</strong>, <sup>‡</sup>Law, K.F., Leidner, B., van Bezouw, M., Paladino, M. P., Rovenpor, D., Baumert, A., Bilewicz, M., Bilgen, A., Chatard, A., Chekroun, P., Chinchilla, J., Choi, H.-S., Euh. H., Gomez, A., Kardos, P., Khoo, Y.H., Li, M., Legal, J.-B., Loughnan, S., Mari, S., Tan-Mansukhani, R., Muldoon, O., Noor, M., Petrovic, N., Selvanathan, H.P., Ulug, O.M., Wohl, M., Yeung, W.L.V., Young, K. &amp; Zein, R. A. (2026). Distrustful Complacency and Compliance with Coronavirus Prevention Measures in the United States and Across the World<em>. Group Processes and Intergroup Relations, Accepted for Publication.</em><a href=\"https://osf.io/preprints/psyarxiv/d3jtn_v1?view_only=\" target=\"_blank\" rel=\"noopener\"><em> </em></a><a href=\"https://osf.io/preprints/psyarxiv/d3jtn_v1?view_only=\" target=\"_blank\" rel=\"noopener\">https://osf.io/preprints/psyarxiv/d3jtn_v1?view_only=</a>",
-  "media": [],
-  "mentee": true,
-  "topics": []
- },
- {
-  "n": 104,
-  "year": 2026,
   "authors": "‡Law, K. F., ††Wang, Z., Rogers, B., Young, L., Goya-Tochetto, D., Amormino, P., & Syropoulos, S.",
   "title": "Impartial Intergenerational Beneficence as a Source of Work Meaningfulness",
   "journal": "Journal of Business and Psychology",
@@ -86,7 +74,7 @@
   ]
  },
  {
-  "n": 103,
+  "n": 104,
   "year": 2026,
   "authors": "††Wang, Z., ‡Law, K. F., Young, L., & Syropoulos, S.",
   "title": "Investigating Relationships Between Moral Foundations and Support for Revenge",
@@ -98,6 +86,18 @@
   "topics": [
    "morality"
   ]
+ },
+ {
+  "n": 103,
+  "year": 2026,
+  "authors": "*McLamore, Q., *Syropoulos. S., ‡Law, K.F., Leidner, B., van Bezouw, M., Paladino, M. P., Rovenpor, D., Baumert, A., Bilewicz, M., Bilgen, A., Chatard, A., Chekroun, P., Chinchilla, J., Choi, H.-S., Euh. H., Gomez, A., Kardos, P., Khoo, Y.H., Li, M., Legal, J.-B., Loughnan, S., Mari, S., Tan-Mansukhani, R., Muldoon, O., Noor, M., Petrovic, N., Selvanathan, H.P., Ulug, O.M., Wohl, M., Yeung, W.L.V., Young, K. & Zein, R. A.",
+  "title": "Distrustful Complacency and Compliance with Coronavirus Prevention Measures in the United States and Across the World",
+  "journal": "Group Processes & Intergroup Relations",
+  "url": "https://doi.org/10.1177/13684302261508425",
+  "cite": "*McLamore, Q., <strong>*Syropoulos. S.</strong>, <sup>‡</sup>Law, K.F., Leidner, B., van Bezouw, M., Paladino, M. P., Rovenpor, D., Baumert, A., Bilewicz, M., Bilgen, A., Chatard, A., Chekroun, P., Chinchilla, J., Choi, H.-S., Euh. H., Gomez, A., Kardos, P., Khoo, Y.H., Li, M., Legal, J.-B., Loughnan, S., Mari, S., Tan-Mansukhani, R., Muldoon, O., Noor, M., Petrovic, N., Selvanathan, H.P., Ulug, O.M., Wohl, M., Yeung, W.L.V., Young, K. &amp; Zein, R. A. (2026). Distrustful Complacency and Compliance with Coronavirus Prevention Measures in the United States and Across the World. <em>Group Processes &amp; Intergroup Relations, Advance Online Publication.</em> <a href=\"https://doi.org/10.1177/13684302261508425\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1177/13684302261508425</a>",
+  "media": [],
+  "mentee": true,
+  "topics": []
  },
  {
   "n": 102,
